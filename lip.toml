@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/Electrocharge/Better-Third-Person"
+version = "1.1.0"
+
+[info]
+name = "Better Third Person"
+description = "Free-orbit third person for Minecraft Bedrock: independent camera rotation, camera-relative movement, and on-screen toggle. Client-side only for LeviLauncher."
+tags = ["visual", "camera", "client"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/BetterThirdPerson.levipack"]
